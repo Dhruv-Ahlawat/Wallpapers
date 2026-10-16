@@ -221,5 +221,8 @@
     <td><img src="walls/green-hair.png" width="400"/></td>
     <td><img src="walls/wall.png" width="400"/></td>
   </tr>
+   <tr>
+    <td><img src="walls/wallpaper.png" width="400"/></td>
+  </tr>
 </table>
 
