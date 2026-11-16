@@ -4,7 +4,7 @@
   <tr>
     <td><img src="walls/001.jpg" width="400"/></td>
     <td><img src="walls/002.png" width="400"/></td>
-    <td><img src="walls/003.jpeg" width="400"/></td>
+    <td><img src="walls/desktop.jpg" width="400"/></td>
   </tr>
   <tr>
     <td><img src="walls/004.png" width="400"/></td>
@@ -223,6 +223,7 @@
   </tr>
    <tr>
     <td><img src="walls/wallpaper.png" width="400"/></td>
+    <td><img src="walls/003.jpeg" width="400"/></td>
   </tr>
 </table>
 
